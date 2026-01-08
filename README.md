@@ -1,7 +1,20 @@
 ## Hi there 👋
 
-<!--
-**LiangAMei/LiangAMei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 我
+软件工程专业大一学生，其实我叫梁阿媚，但总是被翻译成梅:(  正在系统学习C语言和计算机基础知识点，记录学习过程，分享编程练习代码。
+
+###  目前学习
+-  正在学：C语言指针、结构体、文件操作
+- 也在学：数据结构（线性表）、Git版本控制
+  
+###  技术栈
+- 编程语言：C、Python、Java
+- 工具：VS2022、Git、GitHub、PyCharm
+
+### 留言
+- 不要逼一旬老人学计算机...
+- 话说谁教教怎么打表情包出来:)
+<!--LiangAMei/LiangAMei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
